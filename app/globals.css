@@ -352,3 +352,124 @@ body {
   color: #fff;
   font-weight: 500;
 }
+/* ===== Right Column ===== */
+.right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ===== Calendar ===== */
+.calendar-card {
+  background: var(--schola-blue);
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.calendar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.calendar-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--schola-navy);
+}
+
+.calendar-nav {
+  display: flex;
+  gap: 8px;
+}
+
+.calendar-nav button {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--schola-navy);
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  row-gap: 6px;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.calendar-dow {
+  color: var(--schola-muted);
+  padding-bottom: 6px;
+}
+
+.calendar-day {
+  width: 32px;
+  height: 32px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: var(--schola-navy);
+}
+
+.calendar-day.other {
+  color: #8fb4c1;
+}
+
+.calendar-day.event {
+  background: var(--schola-pink);
+  font-weight: 600;
+}
+
+.calendar-day.today {
+  background: #fff;
+  font-weight: 700;
+}
+
+/* ===== Events ===== */
+.events-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.event-item {
+  background: #f8f9fc;
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-top: 12px;
+}
+
+.event-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.8rem;
+  color: var(--schola-muted);
+}
+
+.event-badge {
+  background: var(--schola-pink);
+  color: var(--schola-navy);
+  border-radius: 6px;
+  padding: 2px 8px;
+  font-weight: 500;
+}
+
+.event-name {
+  margin: 8px 0 4px;
+  font-weight: 600;
+  color: var(--schola-navy);
+}
+
+.event-target {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--schola-muted);
+}
