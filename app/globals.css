@@ -156,3 +156,46 @@ body {
   color: var(--schola-muted);
   margin: 0;
 }
+/* ===== Stat Cards ===== */
+.stat-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.stat-label {
+  color: var(--schola-muted);
+  font-size: 0.9rem;
+  margin: 0 0 6px;
+}
+
+.stat-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--schola-navy);
+  margin: 0;
+}
+
+.stat-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+}
+
+.stat-icon.navy {
+  background: var(--schola-navy);
+  color: #fff;
+}
+
+.stat-icon.pink {
+  background: var(--schola-pink);
+  color: var(--schola-navy);
+}
