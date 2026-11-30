@@ -199,3 +199,65 @@ body {
   background: var(--schola-pink);
   color: var(--schola-navy);
 }
+/* ===== Chart Cards ===== */
+.chart-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  height: 100%;
+}
+
+.chart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.chart-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--schola-navy);
+  margin: 0;
+}
+
+.chart-select {
+  background: var(--schola-blue);
+  color: var(--schola-navy);
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.chart-box {
+  position: relative;
+  height: 240px;
+}
+
+.donut-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--schola-navy);
+}
+
+.legend-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  font-size: 0.9rem;
+  color: var(--schola-muted);
+}
+
+.legend-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  margin-right: 6px;
+}
