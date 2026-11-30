@@ -1,5 +1,7 @@
 import Topbar from "../components/Topbar";
 import StatCard from "../components/StatCard";
+import GenderChart from "../components/GenderChart";
+import AttendanceChart from "../components/AttendanceChart";
 
 const stats = [
   { label: "Enrolled Students", value: 1245, icon: "bi-mortarboard", color: "navy" },
@@ -24,6 +26,14 @@ export default function Home() {
             />
           </div>
         ))}
+      </div>
+            <div className="row g-3">
+        <div className="col-12 col-lg-4">
+          <GenderChart />
+        </div>
+        <div className="col-12 col-lg-4">
+          <AttendanceChart />
+        </div>
       </div>
     </>
   );
