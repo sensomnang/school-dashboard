@@ -4,6 +4,7 @@ import PerformanceChart from "../components/PerformanceChart";
 import EarningsChart from "../components/EarningsChart";
 import GenderChart from "../components/GenderChart";
 import AttendanceChart from "../components/AttendanceChart";
+import TodoList from "../components/TodoList";
 
 const stats = [
   { label: "Enrolled Students", value: 1245, icon: "bi-mortarboard", color: "navy" },
@@ -40,6 +41,9 @@ export default function Home() {
         </div>
         <div className="col-12 col-md-6 col-xl-4">
           <AttendanceChart />
+        </div>
+                <div className="col-12 col-md-12 col-xl-4">
+          <TodoList />
         </div>
       </div>
     </>
