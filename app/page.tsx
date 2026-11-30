@@ -1,3 +1,9 @@
+import Topbar from "../components/Topbar";
+
 export default function Home() {
-  return <h1 className="fw-bold">Dashboard</h1>;
+  return (
+    <>
+      <Topbar title="Dashboard" />
+    </>
+  );
 }
