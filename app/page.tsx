@@ -1,5 +1,7 @@
 import Topbar from "../components/Topbar";
 import StatCard from "../components/StatCard";
+import PerformanceChart from "../components/PerformanceChart";
+import EarningsChart from "../components/EarningsChart";
 import GenderChart from "../components/GenderChart";
 import AttendanceChart from "../components/AttendanceChart";
 
@@ -15,23 +17,28 @@ export default function Home() {
     <>
       <Topbar title="Dashboard" />
 
-      <div className="row g-3 mb-4">
+      <div className="row g-3 mb-3">
         {stats.map((s) => (
           <div className="col-12 col-sm-6 col-xl-3" key={s.label}>
-            <StatCard
-              label={s.label}
-              value={s.value}
-              icon={s.icon}
-              color={s.color}
-            />
+            <StatCard label={s.label} value={s.value} icon={s.icon} color={s.color} />
           </div>
         ))}
       </div>
-            <div className="row g-3">
-        <div className="col-12 col-lg-4">
+
+      <div className="row g-3 mb-3">
+        <div className="col-12 col-xl-5">
+          <PerformanceChart />
+        </div>
+        <div className="col-12 col-xl-7">
+          <EarningsChart />
+        </div>
+      </div>
+
+      <div className="row g-3">
+        <div className="col-12 col-md-6 col-xl-4">
           <GenderChart />
         </div>
-        <div className="col-12 col-lg-4">
+        <div className="col-12 col-md-6 col-xl-4">
           <AttendanceChart />
         </div>
       </div>
